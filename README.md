@@ -7,6 +7,6 @@ the excuse a laptop gives as it dies at one percent battery.
 `main.py` is deterministic and stdlib-only. It writes exactly one line to
 `/output/entry.txt`:
 
-> I held 1% for twenty minutes out of pure spite — consider this my resignation letter.
+> I've been sitting at one percent for twenty minutes - I wasn't dying, I was waiting for an audience.
 
 Run it with `python3 main.py`.
