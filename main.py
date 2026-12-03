@@ -16,8 +16,12 @@ def main() -> None:
     assert text and not text.isspace()
     out_dir = "/output"
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as f:
         f.write(text + "\n")
+    # Read-back round trip: the file on disk must be exactly the line.
+    with open(path, "r", encoding="utf-8") as f:
+        assert f.read() == text + "\n"
 
 
 if __name__ == "__main__":
