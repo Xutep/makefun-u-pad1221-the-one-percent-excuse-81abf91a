@@ -7,7 +7,7 @@ gives as it dies at one percent battery - to /output/entry.txt.
 
 import os
 
-LINE = "I've been sitting at one percent for twenty minutes - I wasn't dying, I was waiting for an audience."
+LINE = "I've been sitting at one percent for twenty minutes - I wasn't dying, I was holding out for applause."
 
 def main():
     os.makedirs("/output", exist_ok=True)
